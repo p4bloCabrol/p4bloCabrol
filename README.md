@@ -1,7 +1,7 @@
 ### 👋 Hi, I’m @p4bloCabrol aka Pablo Esteban Nicolas Cabrol
 
-- 👀 I’m passionate about coding in Angular and React, with a growing interest in web components actualy working on Cognizant Softvision as a front end developer.
-- 🌱 Currently diving into copilot sheppard stuff.
+- 👀 I’m passionate about coding in Angular and React, with a growing interest in web components actualy working on Encora as a Senior front end developer.
+- 🌱 Currently Full Claude AI developer.
 - 🎨 I’m a product designer with a strong focus on digital interfaces and user experience.
 - 💼 I’m looking to collaborate on front-end projects, especially those that involve complex design patterns and interface architectures.
 - 📫 You can reach me via [pabloecabrol@gmail.com] or on [[Linkedin](https://www.linkedin.com/in/pablo-cabrol/)].
