@@ -1,10 +1,12 @@
-### 👋 Hi, I’m @p4bloCabrol aka Pablo Esteban Nicolas Cabrol
+### 👋 Hi, I'm Pablo Cabrol
 
-- 👀 I’m passionate about coding in Angular and React, with a growing interest in web components actualy working on Encora as a Senior front end developer.
-- 🌱 Currently Full Claude AI developer.
-- 🎨 I’m a product designer with a strong focus on digital interfaces and user experience.
-- 💼 I’m looking to collaborate on front-end projects, especially those that involve complex design patterns and interface architectures.
-- 📫 You can reach me via [[Linkedin](https://www.linkedin.com/in/pablo-cabrol/)].
-- ⚡ Fun fact: I'm a huge fan of extreme technical metal, sci-fi, and fantasy!
-- 🏡 I live in San Benito, Entre Ríos, Argentina, with my wife and two amazing kids.
+> Product-minded senior engineer orchestrating AI agents across the whole software lifecycle. Angular · React · Claude Code · Powered by mate 🧉
+
+- 🧭 Senior front-end engineer at Encora. I build Angular & React libraries and care about the web components that sit under them.
+- 🤖 I work with AI agents across the full cycle, from idea to spec to implementation to review: Claude Code, MCP, skills and guardrails.
+- 🎯 Product mindset: I like starting from the problem and the user, and validating before building.
+- 🤝 Open to collaborating on front-end projects with complex design patterns and interface architectures, and on agent-driven engineering workflows.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/pablo-cabrol/)
+- ⚡ Fun fact: huge fan of extreme technical metal, sci-fi and fantasy.
+- 🏡 Based in San Benito, Entre Ríos, Argentina, with my wife and two amazing kids.
 - 😄 Pronouns: He/Him
