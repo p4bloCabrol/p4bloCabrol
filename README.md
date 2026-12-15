@@ -2,7 +2,7 @@
 
 > Product-minded senior engineer orchestrating AI agents across the whole software lifecycle. Angular · React · Claude Code · Powered by mate 🧉
 
-- 🧭 Senior front-end engineer at Encora. I build Angular & React libraries and care about the web components that sit under them.
+- 🧭 Senior software engineer at Coforge, building Angular & React libraries.
 - 🤖 I work with AI agents across the full cycle, from idea to spec to implementation to review: Claude Code, MCP, skills and guardrails.
 - 🎯 Product mindset: I like starting from the problem and the user, and validating before building.
 - 🤝 Open to collaborating on front-end projects with complex design patterns and interface architectures, and on agent-driven engineering workflows.
